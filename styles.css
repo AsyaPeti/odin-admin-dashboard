@@ -58,13 +58,29 @@ body {
 aside {
   grid-row: span 2;
   display: grid;
-  grid-template-rows: repeat(3, auto) 1fr;
+  grid-template-rows: repeat(3, min-content);
   gap: 48px;
   padding: 24px 72px 24px 24px;
   background-color: lightcoral;
 
   & > * {
     background-color: lightgray;
+  }
+
+  & h1 {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 18px;
+    align-items: center;
+
+    & > * {
+      background-color: lightgreen;
+    }
+
+    & .icon {
+      width: 48px;
+      height: 48px;
+    }
   }
 }
 
