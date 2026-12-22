@@ -47,3 +47,23 @@ button, input, select, textarea {
 }
 
 /* THE MAIN CONTENT */
+body {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+  background-color: lightblue;
+}
+
+aside {
+  grid-column: span 2;
+  background-color: lightcoral;
+}
+
+header {
+  background-color: lightcyan;
+}
+
+main {
+  background-color: lightgoldenrodyellow;
+}
