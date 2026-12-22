@@ -56,8 +56,16 @@ body {
 }
 
 aside {
-  grid-column: span 2;
+  grid-row: span 2;
+  display: grid;
+  grid-template-rows: repeat(3, auto) 1fr;
+  gap: 48px;
+  padding: 24px 72px 24px 24px;
   background-color: lightcoral;
+
+  & > * {
+    background-color: lightgray;
+  }
 }
 
 header {
