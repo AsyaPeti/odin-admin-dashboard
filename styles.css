@@ -60,16 +60,16 @@ aside {
   display: grid;
   grid-template-rows: repeat(3, min-content);
   gap: 48px;
-  padding: 24px 72px 24px 24px;
+  padding: 24px 60px 24px 24px;
   background-color: lightcoral;
 
   & > * {
     background-color: lightgray;
   }
 
-  & h1 {
+  & h1, & li {
     display: grid;
-    grid-auto-flow: column;
+    grid-template-columns: 48px 1fr;
     gap: 18px;
     align-items: center;
 
@@ -78,10 +78,24 @@ aside {
     }
 
     & .icon {
-      width: 48px;
-      height: 48px;
+      justify-self: center;
     }
   }
+
+  & h1 .icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  & li .icon {
+      width: 24px;
+      height: 24px;
+  }
+}
+
+ul {
+  list-style: none;
+  padding: 0;
 }
 
 header {
