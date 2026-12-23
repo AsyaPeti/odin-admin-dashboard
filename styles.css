@@ -60,7 +60,7 @@ aside {
   display: grid;
   grid-template-rows: repeat(3, min-content);
   gap: 48px;
-  padding: 24px 60px 24px 24px;
+  padding: 24px 72px 24px 24px;
   background-color: lightcoral;
 
   & > * {
@@ -98,8 +98,21 @@ ul {
   padding: 0;
 }
 
+a {
+  text-decoration: none;
+  color: currentColor;
+}
+
 header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 32px;
+  padding: 24px 32px 16px 60px;
   background-color: lightcyan;
+
+  & > * {
+    background-color: lightgray;
+  }
 }
 
 main {
