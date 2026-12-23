@@ -204,7 +204,8 @@ main {
   display: grid;
   grid-template-columns: 1fr 300px;
   grid-template-rows: 1fr 1fr;
-  gap: 16px;
+  column-gap: 16px;
+  row-gap: 32px;
   padding: 32px 24px 60px 16px;
   background-color: lightgoldenrodyellow;
 
@@ -295,6 +296,38 @@ main {
 
     & > * {
       background-color: lightgreen;
+    }
+
+    & ul {
+      display: grid;
+      gap: 24px;
+      padding: 24px;
+      align-items: center;
+
+      & > * {
+        background-color: lightpink;
+      }
+
+      & li {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 8px;
+        align-items: center;
+
+        & > * {
+          background-color: lightsalmon;
+        }
+
+        & a {
+          display: grid;
+          align-items: center;
+        }
+
+        & .image {
+          width: 48px;
+          height: 48px;
+        }
+      }
     }
   }
 }
