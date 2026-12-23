@@ -107,7 +107,7 @@ header {
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 32px;
-  padding: 24px 32px 16px 60px;
+  padding: 24px 60px 16px 60px;
   background-color: lightcyan;
 
   & > * {
@@ -151,6 +151,10 @@ header {
     & a {
       display: grid;
       align-items: center;
+
+      &:last-child {
+        margin-right: 12px;
+      }
     }
 
     & .image {
@@ -195,6 +199,7 @@ main {
   display: grid;
   grid-template-columns: 1fr auto;
   grid-template-rows: 1fr 1fr;
+  gap: 16px;
   padding: 32px 24px 60px 16px;
   background-color: lightgoldenrodyellow;
 
@@ -204,5 +209,12 @@ main {
 
   & .projects {
     grid-row: span 2;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 8px;
+
+    & > * {
+      background-color: lightgreen;
+    }
   }
 }
