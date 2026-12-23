@@ -125,7 +125,7 @@ header {
     gap: 24px;
     align-items: center;
 
-    & * {
+    & > * {
       background-color: lightgreen;
     }
 
@@ -144,7 +144,7 @@ header {
     justify-content: end;
     align-items: center;
 
-    & * {
+    & > * {
       background-color: lightgreen;
     }
 
@@ -166,7 +166,7 @@ header {
     column-gap: 24px;
     align-items: center;
 
-    & * {
+    & > * {
       background-color: lightgreen;
     }
 
@@ -183,7 +183,7 @@ header {
     gap: 24px;
     align-content: center;
 
-    & * {
+    & > * {
       width: 72px;
       height: 36px;
       background-color: lightgreen;
@@ -192,5 +192,17 @@ header {
 }
 
 main {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: 1fr 1fr;
+  padding: 32px 24px 60px 16px;
   background-color: lightgoldenrodyellow;
+
+  & > * {
+    background-color: lightgray;
+  }
+
+  & .projects {
+    grid-row: span 2;
+  }
 }
