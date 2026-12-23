@@ -119,10 +119,15 @@ header {
     height: 24px;
   }
 
+  & .image {
+    width: 48px;
+    height: 48px;
+  }
+
   & > :nth-child(1) {
     display: grid;
-    grid-template-columns: 36px 1fr;
-    gap: 12px;
+    grid-template-columns: auto 1fr;
+    gap: 24px;
     align-items: center;
 
     & * {
@@ -134,6 +139,22 @@ header {
       align-items: center;
       border: none;
       background: transparent;
+    }
+  }
+
+  & > :nth-child(2) {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 24px;
+    align-items: center;
+
+    & * {
+      background-color: lightgreen;
+    }
+
+    & a {
+      display: grid;
+      align-items: center;
     }
   }
 }
