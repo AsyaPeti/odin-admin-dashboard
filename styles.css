@@ -202,7 +202,7 @@ header {
 
 main {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: 1fr 300px;
   grid-template-rows: 1fr 1fr;
   gap: 16px;
   padding: 32px 24px 60px 16px;
@@ -262,6 +262,28 @@ main {
             height: 24px;
           }
         }
+      }
+    }
+  }
+
+  & .announcements {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 8px;
+
+    & > * {
+      background-color: lightgreen;
+    }
+
+    & .announce-list {
+      padding: 24px;
+
+      & h4 {
+        margin-bottom: 4px;
+      }
+
+      & hr {
+        margin: 16px 0;
       }
     }
   }
