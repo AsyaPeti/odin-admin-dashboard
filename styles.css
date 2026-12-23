@@ -287,4 +287,14 @@ main {
       }
     }
   }
+
+  & .trending {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 8px;
+
+    & > * {
+      background-color: lightgreen;
+    }
+  }
 }
