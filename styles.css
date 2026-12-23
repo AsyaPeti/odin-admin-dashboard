@@ -70,7 +70,7 @@ aside {
   & h1, & li {
     display: grid;
     grid-template-columns: 48px 1fr;
-    gap: 18px;
+    gap: 12px;
     align-items: center;
 
     & > * {
@@ -112,6 +112,29 @@ header {
 
   & > * {
     background-color: lightgray;
+  }
+
+  & .icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  & > :nth-child(1) {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 12px;
+    align-items: center;
+
+    & * {
+      background-color: lightgreen;
+    }
+
+    & button {
+      display: grid;
+      align-items: center;
+      border: none;
+      background: transparent;
+    }
   }
 }
 
