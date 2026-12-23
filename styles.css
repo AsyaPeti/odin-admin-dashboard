@@ -47,50 +47,15 @@ button, input, select, textarea {
 }
 
 /* THE MAIN CONTENT */
+* {
+  border: 1px solid black;
+}
+
 body {
   display: grid;
   grid-template-columns: auto 1fr;
   grid-template-rows: auto 1fr;
   min-height: 100vh;
-  background-color: lightblue;
-}
-
-aside {
-  grid-row: span 2;
-  display: grid;
-  grid-template-rows: repeat(3, min-content);
-  gap: 48px;
-  padding: 24px 72px 24px 24px;
-  background-color: lightcoral;
-
-  & > * {
-    background-color: lightgray;
-  }
-
-  & h1, & li {
-    display: grid;
-    grid-template-columns: 48px 1fr;
-    gap: 12px;
-    align-items: center;
-
-    & > * {
-      background-color: lightgreen;
-    }
-
-    & .icon {
-      justify-self: center;
-    }
-  }
-
-  & h1 .icon {
-    width: 48px;
-    height: 48px;
-  }
-
-  & li .icon {
-      width: 24px;
-      height: 24px;
-  }
 }
 
 ul {
@@ -99,6 +64,7 @@ ul {
 }
 
 a {
+  display: grid;
   text-decoration: none;
   color: currentColor;
 }
@@ -107,96 +73,90 @@ button {
   cursor: pointer;
 }
 
+.icon {
+  place-self: center;
+  width: 24px;
+  height: 24px;
+}
+
+.image {
+  place-self: center;
+  width: 48px;
+  height: 48px;
+}
+
+aside {
+  grid-row: span 2;
+  display: grid;
+  grid-template-rows: repeat(3, min-content);
+  gap: 48px;
+  padding: 24px 72px 24px 24px;
+
+  & h1, & li {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    gap: 12px;
+    align-items: center;
+  }
+
+  & h1 .icon {
+    width: 48px;
+    height: 48px;
+  }
+}
+
 header {
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 32px;
   padding: 24px 60px 16px 60px;
-  background-color: lightcyan;
+}
 
-  & > * {
-    background-color: lightgray;
-  }
+.header-search-bar {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 24px;
+  align-items: center;
 
-  & .icon {
-    width: 24px;
-    height: 24px;
-  }
-
-  & .search-bar {
+  & button {
     display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 24px;
-    align-items: center;
-
-    & > * {
-      background-color: lightgreen;
-    }
-
-    & button {
-      display: grid;
-      align-items: center;
-      border: none;
-      background: transparent;
-      background-color: lightgreen;
-    }
+    border: none;
+    background: transparent;
   }
+}
 
-  & .user-info {
-    display: grid;
-    grid-auto-flow: column;
-    gap: 24px;
-    justify-content: end;
-    align-items: center;
+.header-user-info {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 24px;
+  justify-content: end;
+  align-items: center;
+  padding-right: 12px;
+}
 
-    & > * {
-      background-color: lightgreen;
-    }
-
-    & a {
-      display: grid;
-      align-items: center;
-
-      &:last-child {
-        margin-right: 12px;
-      }
-    }
-
-    & .image {
-      width: 48px;
-      height: 48px;
-    }
-  }
-
-  & .greeting {
+.header-greeting {
     display: grid;
     grid-template-columns: max-content max-content;
     grid-template-rows: 1fr 1fr;
     column-gap: 24px;
     align-items: center;
 
-    & > * {
-      background-color: lightgreen;
-    }
-
-    & .image {
+  & .image {
       grid-row: span 2;
       width: 72px;
       height: 72px;
-    }
   }
+}
 
-  & .buttons {
-    display: grid;
-    grid-auto-flow: column;
-    gap: 24px;
-    align-content: center;
+.header-buttons {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 24px;
+  align-content: center;
 
-    & > * {
-      width: 72px;
-      height: 36px;
-      background-color: lightgreen;
-    }
+  & button {
+    width: 72px;
+    height: 36px;
   }
 }
 
@@ -204,130 +164,74 @@ main {
   display: grid;
   grid-template-columns: 1fr 300px;
   grid-template-rows: 1fr 1fr;
-  column-gap: 16px;
-  row-gap: 32px;
+  gap: 32px 16px;
   padding: 32px 24px 60px 16px;
-  background-color: lightgoldenrodyellow;
+}
 
-  & > * {
-    background-color: lightgray;
+.main-projects {
+  grid-row: span 2;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 8px;
+}
+
+.project-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  display: grid;
+  gap: 4px;
+  padding: 24px;
+  padding-right: 16px;
+}
+
+.card-text a {
+  margin-bottom: 4px;
+}
+
+.card-icons {
+  place-self: end;
+  display: grid;
+  grid-auto-flow: column;
+  gap: 24px;
+}
+
+.main-announcements {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 8px;
+}
+
+.announcements-list {
+  padding: 24px;
+
+  & a {
+    margin-bottom: 4px;
   }
 
-  & .projects {
-    grid-row: span 2;
+  & hr {
+    margin: 16px 0;
+  }
+}
+
+.main-trending {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 8px;
+
+  & ul {
     display: grid;
-    grid-template-rows: auto 1fr;
-    gap: 8px;
+    gap: 24px;
+    padding: 24px;
 
-    & > * {
-      background-color: lightgreen;
-    }
-
-    & .project-cards {
+    & li {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 24px;
-
-      & > * {
-        background-color: lightpink;
-      }
-
-      & .card {
-        display: grid;
-        grid-template-rows: 1fr auto;
-        gap: 4px;
-        padding: 24px;
-        padding-right: 16px;
-
-        & > * {
-          background-color: lightsalmon;
-        }
-
-        & .card-icons {
-          place-self: end;
-          display: grid;
-          grid-auto-flow: column;
-          gap: 24px;
-
-          & > * {
-            background-color: lightseagreen;
-          }
-
-          & a {
-            display: grid;
-            align-items: center;
-          }
-
-          & .icon {
-            width: 24px;
-            height: 24px;
-          }
-        }
-      }
-    }
-  }
-
-  & .announcements {
-    display: grid;
-    grid-template-rows: auto 1fr;
-    gap: 8px;
-
-    & > * {
-      background-color: lightgreen;
-    }
-
-    & .announce-list {
-      padding: 24px;
-
-      & h4 {
-        margin-bottom: 4px;
-      }
-
-      & hr {
-        margin: 16px 0;
-      }
-    }
-  }
-
-  & .trending {
-    display: grid;
-    grid-template-rows: auto 1fr;
-    gap: 8px;
-
-    & > * {
-      background-color: lightgreen;
-    }
-
-    & ul {
-      display: grid;
-      gap: 24px;
-      padding: 24px;
+      grid-template-columns: auto 1fr;
+      gap: 8px;
       align-items: center;
-
-      & > * {
-        background-color: lightpink;
-      }
-
-      & li {
-        display: grid;
-        grid-template-columns: auto 1fr;
-        gap: 8px;
-        align-items: center;
-
-        & > * {
-          background-color: lightsalmon;
-        }
-
-        & a {
-          display: grid;
-          align-items: center;
-        }
-
-        & .image {
-          width: 48px;
-          height: 48px;
-        }
-      }
     }
   }
 }
