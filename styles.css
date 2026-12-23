@@ -119,12 +119,7 @@ header {
     height: 24px;
   }
 
-  & .image {
-    width: 48px;
-    height: 48px;
-  }
-
-  & > :nth-child(1) {
+  & > .search-bar {
     display: grid;
     grid-template-columns: auto 1fr;
     gap: 24px;
@@ -142,7 +137,7 @@ header {
     }
   }
 
-  & > :nth-child(2) {
+  & > .user-info {
     display: grid;
     grid-auto-flow: column;
     gap: 24px;
@@ -155,6 +150,29 @@ header {
     & a {
       display: grid;
       align-items: center;
+    }
+
+    & .image {
+      width: 48px;
+      height: 48px;
+    }
+  }
+
+  & > .greeting {
+    display: grid;
+    grid-template-columns: max-content max-content;
+    grid-template-rows: 1fr 1fr;
+    column-gap: 24px;
+    align-items: center;
+
+    & * {
+      background-color: lightgreen;
+    }
+
+    & .image {
+      grid-row: span 2;
+      width: 72px;
+      height: 72px;
     }
   }
 }
