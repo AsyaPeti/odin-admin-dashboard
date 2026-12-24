@@ -79,8 +79,8 @@ button {
 
 .icon {
   place-self: center;
-  width: 24px;
-  height: 24px;
+  width: 32px;
+  height: 32px;
 }
 
 .image {
@@ -94,18 +94,49 @@ aside {
   display: grid;
   grid-template-rows: repeat(3, min-content);
   gap: 48px;
-  padding: 24px 72px 24px 24px;
+  padding: 24px;
+  background: repeating-linear-gradient(
+    45deg,
+    #fff,
+    #fff 10px,
+    #c8102e 10px,
+    #c8102e 20px
+  );
 
-  & h1, & li {
+  & h1, li {
     display: grid;
-    grid-template-columns: 48px 1fr;
-    gap: 12px;
-    align-items: center;
+    place-items: center;
   }
 
-  & h1 .icon {
-    width: 48px;
-    height: 48px;
+  & h1, ul {
+    border: 3px solid #ffd700;
+    border-radius: 16px;
+    corner-shape: scoop;
+    padding: 1rem;
+    background-color: #fff;
+    /* color: #102d21; */
+    outline: 3px solid #ffd700;
+    outline-offset: -9px;
+  }
+
+  & h1 {
+    grid-template-columns: 48px 1fr;
+    gap: 12px;
+    font-family: "Cinzel Decorative";
+    
+    .icon {
+      width: 48px;
+      height: 48px;
+    }
+  }
+  
+  & ul {
+    font-family: "Playfair Display";
+    font-size: 1.25rem;
+  }
+
+  & li {
+    grid-template-columns: 68px 1fr;
   }
 }
 
