@@ -116,8 +116,8 @@ aside {
 
   & h1, ul {
     border: 3px solid #ffd700;
-    border-radius: 16px;
-    corner-shape: scoop;
+    /* border-radius: 16px;
+    corner-shape: scoop; */
     padding: 1rem;
     background-color: #fff;
     /* color: #102d21; */
@@ -216,14 +216,6 @@ header {
       background-color: #ffd700;
       mask: url(icons/notifications-on.svg);
     }
-  }
-
-  & a.image {
-    border-radius: 50%;
-    background-image: url(images/christmas-avatar.jpg);
-    background-size: 100%;
-    background-position: center;
-    overflow: hidden;
   }
 
   & a:last-child:hover, & a:last-child:focus-visible {
