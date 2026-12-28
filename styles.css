@@ -358,7 +358,7 @@ main {
   place-self: end;
   display: grid;
   grid-auto-flow: column;
-  gap: 24px;
+  gap: 18px;
 
   & a.icon {
     background-color: currentColor;
