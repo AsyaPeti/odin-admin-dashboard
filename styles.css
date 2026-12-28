@@ -142,7 +142,7 @@ aside {
     grid-template-columns: 48px 1fr;
 
     & a:hover, & a:focus {
-      color: #1f4d3a;
+      color: #2c6d52;
     }
   }
 }
@@ -229,6 +229,11 @@ header {
     background-size: contain;
     background-repeat: no-repeat;
     background-color: #d6e6d9;
+
+    &:hover, &:focus {
+      outline: 3px solid #ffd700;
+      box-shadow: 0 0 15px 0 #fffa;
+    }
   }
 
   & a:last-child:hover, & a:last-child:focus-visible {
@@ -285,7 +290,7 @@ header {
     height: 40px;
     font-weight: bold;
 
-    &:hover {
+    &:hover, &:focus {
       outline: 3px solid #ffd700;
       box-shadow: 0 0 15px 0 #fffa;
     }
@@ -343,6 +348,10 @@ main {
 
 .card-text a {
   margin-bottom: 16px;
+
+  &:hover, &:focus {
+    color: #2c6d52;
+  }
 }
 
 .card-icons {
