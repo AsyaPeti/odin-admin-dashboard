@@ -50,7 +50,7 @@ button, input, select, textarea {
 
 /* THE MAIN CONTENT */
 * {
-  border: 1px solid black;
+  /* border: 1px solid black; */
 
   &:focus-visible {
     border-radius: 3px;
@@ -314,12 +314,17 @@ main {
   grid-template-columns: 1fr 300px;
   grid-template-rows: 1fr 1fr;
   gap: 32px 16px;
-  padding: 16px 24px 60px 16px;
+  align-content: space-between;
+  padding: 8px 24px 60px 16px;
 
   & h2 {
     font-family: "EB Garamond";
     font-size: 1.75rem;
     color: #fff;
+  }
+
+  & p {
+    color: #555;
   }
 }
 
@@ -347,7 +352,7 @@ main {
 }
 
 .card-text a {
-  margin-bottom: 16px;
+  margin-bottom: 8px;
 
   &:hover, &:focus {
     color: #2c6d52;
@@ -393,14 +398,29 @@ main {
 }
 
 .announcements-list {
+  align-content: center;
+  border-radius: 10px;
   padding: 24px;
+  background-color: #fff;
 
   & a {
     margin-bottom: 4px;
+    padding: 0 4px;
+
+    &:hover, &:focus {
+      color: #2c6d52;
+    }
+  }
+
+  & p {
+    padding: 0 4px;
+    font-size: 0.75rem;
   }
 
   & hr {
     margin: 16px 0;
+    border: none;
+    border-top: 1px solid #b3202a;
   }
 }
 
