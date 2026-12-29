@@ -18,3 +18,8 @@ new-year-5: https://www.magnific.com/free-vector/background-colorful-fireworks_1
 new-year-6: https://www.magnific.com/free-vector/flat-fireworks-pack_831755.htm#fromView=detail&position=4&uuid=4b3ed1d7-ab1f-43d2-a749-02556c2ad7b1&track=ais_hybrid&from_element=cross_selling__vector (magnific)
 new-year-7: https://www.magnific.com/free-vector/background-with-fireworks-flat-design_1175886.htm#fromView=search&page=2&position=23&uuid=4b3ed1d7-ab1f-43d2-a749-02556c2ad7b1&track=ais_hybrid&query=Fireworks+illustration (magnific)
 new-year-8: https://www.magnific.com/free-vector/colorful-fireworks-pack_1193374.htm#fromView=search&page=2&position=40&uuid=4b3ed1d7-ab1f-43d2-a749-02556c2ad7b1&track=ais_hybrid&query=Fireworks+illustration (magnific)
+
+lunar-new-year-1: https://www.magnific.com/free-vector/flat-background-chinese-new-year-festival_91707495.htm#fromView=search&page=2&position=9&uuid=3672acd7-1041-4325-9216-8b17a6461b85&track=ais_hybrid&query=Chinese+dragon+flat (magnific)
+lunar-new-year-2: https://www.magnific.com/free-vector/flat-illustration-chinese-new-year-festival_93758540.htm#fromView=search&page=2&position=21&uuid=3672acd7-1041-4325-9216-8b17a6461b85&track=ais_hybrid&query=Chinese+dragon+flat (magnific)
+lunar-new-year-3: https://www.magnific.com/free-vector/hand-drawn-chinese-zodiac-animal-illustration_35271378.htm#fromView=detail&position=3&uuid=3672acd7-1041-4325-9216-8b17a6461b85&track=ais_hybrid&from_element=cross_selling__vector (magnific)
+lunar-new-year-4: https://www.magnific.com/free-vector/flat-background-chinese-new-year-festival_91707446.htm#fromView=search&page=2&position=44&uuid=3672acd7-1041-4325-9216-8b17a6461b85&track=ais_hybrid&query=Chinese+dragon+flat (magnific)

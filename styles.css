@@ -467,7 +467,7 @@ main {
       }
 
       & #new-year {
-        background-image: url(images/new-year-5.jpg);
+        background-image: url("images/new-year-5.jpg");
         background-position: -5px -5px;
         background-size: 70px 70px;
         background-color: #140641;
@@ -477,6 +477,13 @@ main {
         background-image: url("images/christmas-2.jpg");
         background-position: -1px -1px;
         background-color: #d6e6d9;
+      }
+
+      & #lunar-new-year {
+        background-image: url("images/lunar-new-year-1.jpg");
+        background-position: -24px 0px;
+        background-size: auto 60px;
+        background-color: #fcf1eb;
       }
 
       & a:hover, & a:focus {
