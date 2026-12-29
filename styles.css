@@ -456,19 +456,28 @@ main {
       gap: 24px;
       align-items: center;
 
-      & #christmas {
-        border: 1px solid #fff;
+      & .image {
         border-radius: 50%;
-        background-image: url("images/christmas-2.jpg");
-        background-position: -1px -1px;
         background-size: contain;
         background-repeat: no-repeat;
-        background-color: #d6e6d9;
 
         &:hover, &:focus {
           outline: 3px solid #2c6d52;
         }
-  }
+      }
+
+      & #new-year {
+        background-image: url(images/new-year-5.jpg);
+        background-position: -5px -5px;
+        background-size: 70px 70px;
+        background-color: #140641;
+      }
+
+      & #christmas {
+        background-image: url("images/christmas-2.jpg");
+        background-position: -1px -1px;
+        background-color: #d6e6d9;
+      }
 
       & a:hover, & a:focus {
         color: #2c6d52;

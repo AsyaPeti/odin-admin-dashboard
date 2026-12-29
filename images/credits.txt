@@ -9,3 +9,12 @@ christmas-9: https://www.magnific.com/free-vector/vintage-christmas-tree-illustr
 christmas-10: https://www.magnific.com/free-vector/watercolor-christmas-tree-concept_10624835.htm#fromView=search&page=2&position=5&uuid=fca8e570-00a8-47eb-a819-1fd9d1afa358&track=ais_hybrid&query=christmas+tree (pikisuperstar)
 christmas-11: https://www.magnific.com/free-vector/flat-design-christmas-tree_10851102.htm#fromView=detail&position=2&uuid=fca8e570-00a8-47eb-a819-1fd9d1afa358&track=ais_hybrid&from_element=cross_selling__vector (magnific)
 christmas-12: https://www.magnific.com/free-vector/2d-christmas-tree-illustration_11373008.htm#fromView=search&page=1&position=15&uuid=fca8e570-00a8-47eb-a819-1fd9d1afa358&track=ais_hybrid&query=christmas+tree (magnific)
+
+new-year-1: https://www.magnific.com/free-vector/fireworks-background-template_6555626.htm#fromView=keyword&page=1&position=2&uuid=db96856f-88b8-40b6-9686-e90574cb57eb&track=ais_hybrid&query=Fireworks+illustration (brgfx)
+new-year-2: https://www.magnific.com/free-vector/vibrant-fireworks-display-red-blue_418251644.htm#fromView=search&page=1&position=6&uuid=4b3ed1d7-ab1f-43d2-a749-02556c2ad7b1&track=ais_hybrid&query=Fireworks+illustration (brgfx)
+new-year-3: https://www.magnific.com/free-vector/colorful-fireworks-background-flat-design_1174140.htm#fromView=search&page=1&position=45&uuid=4b3ed1d7-ab1f-43d2-a749-02556c2ad7b1&track=ais_hybrid&query=Fireworks+illustration (magnific)
+new-year-4: https://www.magnific.com/free-vector/background-colored-rockets-flat-design_1174141.htm#fromView=detail&position=0&uuid=4b3ed1d7-ab1f-43d2-a749-02556c2ad7b1&track=ais_hybrid&from_element=cross_selling__vector (magnific)
+new-year-5: https://www.magnific.com/free-vector/background-colorful-fireworks_1172297.htm#fromView=detail&position=8&uuid=4b3ed1d7-ab1f-43d2-a749-02556c2ad7b1&track=ais_hybrid&from_element=cross_selling__vector (magnific)
+new-year-6: https://www.magnific.com/free-vector/flat-fireworks-pack_831755.htm#fromView=detail&position=4&uuid=4b3ed1d7-ab1f-43d2-a749-02556c2ad7b1&track=ais_hybrid&from_element=cross_selling__vector (magnific)
+new-year-7: https://www.magnific.com/free-vector/background-with-fireworks-flat-design_1175886.htm#fromView=search&page=2&position=23&uuid=4b3ed1d7-ab1f-43d2-a749-02556c2ad7b1&track=ais_hybrid&query=Fireworks+illustration (magnific)
+new-year-8: https://www.magnific.com/free-vector/colorful-fireworks-pack_1193374.htm#fromView=search&page=2&position=40&uuid=4b3ed1d7-ab1f-43d2-a749-02556c2ad7b1&track=ais_hybrid&query=Fireworks+illustration (magnific)
