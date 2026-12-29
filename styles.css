@@ -262,7 +262,7 @@ header {
   & .image {
     border: 1px solid #fff;
     border-radius: 50%;
-    background-image: url("images/christmas-2.jpg");
+    background-image: url("images/christmas.jpg");
     background-position: -1px -1px;
     background-size: contain;
     background-repeat: no-repeat;
@@ -294,7 +294,7 @@ header {
       border-radius: 50%;
       width: 90px;
       height: 90px;
-      background-image: url("images/christmas-2.jpg");
+      background-image: url("images/christmas.jpg");
       background-position: -1px -1px;
       background-size: contain;
       background-repeat: no-repeat;
@@ -486,27 +486,27 @@ main {
     }
 
     & #new-year {
-      background-image: url("images/new-year-5.jpg");
+      background-image: url("images/new-year.jpg");
       background-position: -5px -5px;
       background-size: 70px 70px;
       background-color: #140641;
     }
 
     & #christmas {
-      background-image: url("images/christmas-2.jpg");
+      background-image: url("images/christmas.jpg");
       background-position: -1px -1px;
       background-color: #d6e6d9;
     }
 
     & #lunar-new-year {
-      background-image: url("images/lunar-new-year-1.jpg");
+      background-image: url("images/lunar-new-year.jpg");
       background-position: -24px 0px;
       background-size: auto 60px;
       background-color: #fcf1eb;
     }
 
     & #hanukkah {
-      background-image: url("images/hanukkah-8.jpg");
+      background-image: url("images/hanukkah.jpg");
       background-position: -2.5px -2.5px;
       background-size: auto 65px;
       background-color: #85a0cd;
