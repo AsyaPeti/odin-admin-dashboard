@@ -48,62 +48,58 @@ button, input, select, textarea {
 
 /* THE MAIN CONTENT */
 @font-face {
-  font-family: 'Poppins';
+  font-family: "Poppins";
   src:
-    url('../fonts/poppins-v24-latin-regular.woff2') format('woff2'),
-    url('../fonts/poppins-v24-latin-regular.ttf') format('truetype');
+    url("fonts/poppins-v24-latin-regular.woff2") format("woff2"),
+    url("fonts/poppins-v24-latin-regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Poppins';
+  font-family: "Poppins";
   src:
-    url('../fonts/poppins-v24-latin-700.woff2') format('woff2'),
-    url('../fonts/poppins-v24-latin-700.ttf') format('truetype');
+    url("fonts/poppins-v24-latin-700.woff2") format("woff2"),
+    url("fonts/poppins-v24-latin-700.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Playfair Display';
+  font-family: "Playfair Display";
   src:
-    url('../fonts/playfair-display-v40-latin-regular.woff2') format('woff2'),
-    url('../fonts/playfair-display-v40-latin-regular.ttf') format('truetype');
+    url("fonts/playfair-display-v40-latin-regular.woff2") format("woff2"),
+    url("fonts/playfair-display-v40-latin-regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Playfair Display';
+  font-family: "Playfair Display";
   src:
-    url('../fonts/playfair-display-v40-latin-700.woff2') format('woff2'),
-    url('../fonts/playfair-display-v40-latin-700.ttf') format('truetype');
+    url("fonts/playfair-display-v40-latin-700.woff2") format("woff2"),
+    url("fonts/playfair-display-v40-latin-700.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Playfair Display';
+  font-family: "Playfair Display";
   src:
-    url('../fonts/playfair-display-v40-latin-italic.woff2') format('woff2'),
-    url('../fonts/playfair-display-v40-latin-italic.ttf') format('truetype');
+    url("fonts/playfair-display-v40-latin-italic.woff2") format("woff2"),
+    url("fonts/playfair-display-v40-latin-italic.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 
-* {
-  /* border: 1px solid black; */
-
-  &:focus-visible {
+*:focus-visible {
     border-radius: 3px;
     outline: 3px solid #b3202a;
-  }
 }
 
 body {
@@ -150,28 +146,25 @@ aside {
   grid-template-rows: repeat(3, min-content);
   gap: 48px;
   padding: 48px;
-  background-color: #b3202a;
   background-image: url("images/aside-bg.svg");
-  /* background-image:
-    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 52.2163' width='100' height='52.2163'><rect width='100' height='52.2163' fill='%23b3202a'/><path fill='%23fff' d='M0,0 L50,41.9550 L100,0 L100,26.1081 L50,68.0631 L0,26.1081 Z M0,-52.2163 L50,-10.2613 L100,-52.2163 L100,-26.1081 L50,15.8469 L0,-26.1081 Z'/></svg>"); */
-  background-size: auto 35px;
+  background-size: auto 34px;
   background-repeat: repeat;
+  background-color: #b3202a;
 
-  & h1, li {
-    display: grid;
-    place-items: center;
-  }
-
-  & h1, ul {
+  & h1, & ul {
     padding: 16px 24px;
     background-color: #fff;
     outline: 5px solid #ffd700;
     outline-offset: -7.5px;
   }
 
-  & h1 {
+  & h1, & li {
+    display: grid;
     grid-template-columns: 48px 1fr;
     gap: 12px;
+  }
+
+  & h1 {
     font-family: "Playfair Display", Georgia, 'Times New Roman', Times, serif;
     font-size: 2.25rem;
     
@@ -186,7 +179,7 @@ aside {
   }
 
   & li {
-    grid-template-columns: 48px 1fr;
+    justify-items: center;
 
     & a:hover, & a:focus {
       color: #2c6d52;
@@ -198,13 +191,11 @@ aside {
 header {
   display: grid;
   grid-template-columns: 1fr auto;
-  gap: 32px;
+  gap: 30px 60px;
   padding: 24px 60px;
   background-image: url("images/header-bg.svg");
-  /* background-image:
-      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'><g fill='%23ffffff' fill-opacity='0.6'><path transform='translate(15, 15) scale(1.1)' d='M20.79,13.95L18.46,14.57L16.46,13.44V10.56L18.46,9.43L20.79,10.05L21.31,8.12L19.54,7.65L20,5.88L18.07,5.36L17.45,7.69L15.45,8.82L13,7.38V5.12L14.71,3.41L13.29,2L12,3.29L10.71,2L9.29,3.41L11,5.12V7.38L8.5,8.82L6.5,7.69L5.92,5.36L4,5.88L4.47,7.65L2.7,8.12L3.22,10.05L5.55,9.43L7.55,10.56V13.45L5.55,14.58L3.22,13.96L2.7,15.89L4.47,16.36L4,18.12L5.93,18.64L6.55,16.31L8.55,15.18L11,16.62V18.88L9.29,20.59L10.71,22L12,20.71L13.29,22L14.7,20.59L13,18.88V16.62L15.5,15.17L17.5,16.3L18.12,18.63L20,18.12L19.53,16.35L21.3,15.88L20.79,13.95M9.5,10.56L12,9.11L14.5,10.56V13.44L12,14.89L9.5,13.44V10.56Z'/><path transform='translate(140, 140) rotate(15 12 12) scale(0.95)' d='M14.25,12L16.27,11H23L22,9H18.03L20.42,5.83L19.43,3.83L15.37,9.2L13.35,10.21L13.75,8L17.83,2.62L15.64,2.22L12,7L8.4,2.2L6.2,2.6L10.26,8L10.66,10.21L8.82,9.29L8.66,9.21L4.6,3.8L3.6,5.8L6,9H2L1,11H7.77L9.75,12L7.73,13H1L2,15H5.97L3.58,18.17L4.57,20.17L8.63,14.8L10.65,13.79L10.25,16L6.17,21.38L8.36,21.79L12,17L15.6,21.8L17.8,21.4L13.74,16L13.34,13.79L15.34,14.79L19.4,20.2L20.4,18.2L18,15H22L23,13H16.23'/></g></svg>"); */
-  background-repeat: repeat;
   background-size: 90px 90px;
+  background-repeat: repeat;
 
   & *:focus-visible {
     outline-color: #ffd700;
@@ -238,7 +229,7 @@ header {
     &:focus {
       background-color: #fff;
       outline: 3px solid #ffd700;
-      box-shadow: 0 0 15px 0 #fffa;
+      box-shadow: 0 0 15px #fffa;
     }
   }
 }
@@ -246,7 +237,7 @@ header {
 .header-nav {
   display: grid;
   grid-auto-flow: column;
-  gap: 24px;
+  gap: 32px;
   justify-content: end;
   align-items: center;
   padding-right: 12px;
@@ -279,7 +270,7 @@ header {
 
     &:hover, &:focus {
       outline: 3px solid #ffd700;
-      box-shadow: 0 0 15px 0 #fffa;
+      box-shadow: 0 0 15px #fffa;
     }
   }
 
@@ -293,7 +284,6 @@ header {
     grid-template-columns: max-content max-content;
     grid-template-rows: 1fr 1fr;
     column-gap: 24px;
-    align-items: center;
     font-family: "Playfair Display", Georgia, 'Times New Roman', Times, serif;
     font-style: italic;
     color: #fff;
@@ -333,20 +323,20 @@ header {
   & button {
     border: none;
     border-radius: 20px;
-    width: 96px;
+    width: 100px;
     height: 40px;
     font-weight: bold;
 
     &:hover, &:focus {
       outline: 3px solid #ffd700;
-      box-shadow: 0 0 15px 0 #fffa;
+      box-shadow: 0 0 15px #fffa;
     }
   }
 }
 
 .wavy-separator {
   justify-self: center;
-  padding: 10px;
+  padding: 10px 0;
   width: 98%;
   height: 10px;
   background-color: #b3202a;
@@ -360,8 +350,13 @@ main {
   grid-template-columns: 1fr 300px;
   grid-template-rows: 1fr 1fr;
   gap: 48px 24px;
-  align-content: space-between;
-  padding: 8px 24px 60px 24px;
+  padding: 8px 24px 60px;
+
+  & > * {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 16px;
+  }
 
   & h2 {
     font-family: "Playfair Display", Georgia, 'Times New Roman', Times, serif;
@@ -376,9 +371,6 @@ main {
 
 .main-celebrations {
   grid-row: span 2;
-  display: grid;
-  grid-template-rows: auto 1fr;
-  gap: 16px;
 }
 
 .celebrations-cards {
@@ -390,19 +382,20 @@ main {
 
 .card {
   display: grid;
-  gap: 4px;
+  gap: 8px;
   border-left: 10px solid #b3202a;
   border-radius: 10px;
   padding: 24px;
   background-color: #fff;
 
   &:hover {
-    box-shadow: 0 0 15px 0 #fffa;
+    box-shadow: 0 0 15px #fffa;
   }
 }
 
 .card-text a {
   margin-bottom: 8px;
+  line-height: 1.4;
 
   &:hover, &:focus {
     color: #2c6d52;
@@ -413,7 +406,7 @@ main {
   place-self: end;
   display: grid;
   grid-auto-flow: column;
-  gap: 18px;
+  gap: 24px;
 
   & a.icon {
     background-color: currentColor;
@@ -441,13 +434,7 @@ main {
   }
 }
 
-.main-reminders {
-  display: grid;
-  grid-template-rows: auto 1fr;
-  gap: 16px;
-}
-
-.reminders-list {
+.reminders-list, .main-trending ul {
   display: grid;
   align-content: space-around;
   border-radius: 10px;
@@ -455,9 +442,11 @@ main {
   background-color: #fff;
 
   &:hover {
-    box-shadow: 0 0 15px 0 #fffa;
+    box-shadow: 0 0 15px #fffa;
   }
+}
 
+.reminders-list {
   & a {
     margin-bottom: 4px;
     padding: 0 4px;
@@ -469,7 +458,7 @@ main {
 
   & p {
     padding: 0 4px;
-    font-size: 0.75rem;
+    font-size: 0.85rem;
   }
 
   & hr {
@@ -479,69 +468,52 @@ main {
   }
 }
 
-.main-trending {
-  display: grid;
-  grid-template-rows: auto 1fr;
-  gap: 16px;
-
-  & ul {
+.main-trending ul {
+  & li {
     display: grid;
-    gap: 8px;
-    align-content: space-around;
-    border-radius: 10px;
-    padding: 24px;
-    background-color: #fff;
+    grid-template-columns: auto 1fr;
+    gap: 24px;
+    align-items: center;
+    
+    & .image {
+      border-radius: 50%;
+      background-size: contain;
+      background-repeat: no-repeat;
 
-    &:hover {
-      box-shadow: 0 0 15px 0 #fffa;
+      &:hover, &:focus {
+        outline: 3px solid #2c6d52;
+      }
     }
 
-    & li {
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 24px;
-      align-items: center;
+    & #new-year {
+      background-image: url("images/new-year-5.jpg");
+      background-position: -5px -5px;
+      background-size: 70px 70px;
+      background-color: #140641;
+    }
 
-      & .image {
-        border-radius: 50%;
-        background-size: contain;
-        background-repeat: no-repeat;
+    & #christmas {
+      background-image: url("images/christmas-2.jpg");
+      background-position: -1px -1px;
+      background-color: #d6e6d9;
+    }
 
-        &:hover, &:focus {
-          outline: 3px solid #2c6d52;
-        }
-      }
+    & #lunar-new-year {
+      background-image: url("images/lunar-new-year-1.jpg");
+      background-position: -24px 0px;
+      background-size: auto 60px;
+      background-color: #fcf1eb;
+    }
 
-      & #new-year {
-        background-image: url("images/new-year-5.jpg");
-        background-position: -5px -5px;
-        background-size: 70px 70px;
-        background-color: #140641;
-      }
+    & #hanukkah {
+      background-image: url("images/hanukkah-8.jpg");
+      background-position: -2.5px -2.5px;
+      background-size: auto 65px;
+      background-color: #85a0cd;
+    }
 
-      & #christmas {
-        background-image: url("images/christmas-2.jpg");
-        background-position: -1px -1px;
-        background-color: #d6e6d9;
-      }
-
-      & #lunar-new-year {
-        background-image: url("images/lunar-new-year-1.jpg");
-        background-position: -24px 0px;
-        background-size: auto 60px;
-        background-color: #fcf1eb;
-      }
-
-      & #hanukkah {
-        background-image: url("images/hanukkah-8.jpg");
-        background-position: -2.5px -2.5px;
-        background-size: auto 65px;
-        background-color: #85a0cd;
-      }
-
-      & a:hover, & a:focus {
-        color: #2c6d52;
-      }
+    & a:hover, & a:focus {
+      color: #2c6d52;
     }
   }
 }
