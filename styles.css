@@ -486,6 +486,13 @@ main {
         background-color: #fcf1eb;
       }
 
+      & #hanukkah {
+        background-image: url("images/hanukkah-8.jpg");
+        background-position: -2.5px -2.5px;
+        background-size: auto 65px;
+        background-color: #85a0cd;
+      }
+
       & a:hover, & a:focus {
         color: #2c6d52;
       }
