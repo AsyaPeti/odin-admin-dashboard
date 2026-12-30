@@ -47,6 +47,15 @@ button, input, select, textarea {
 }
 
 /* THE MAIN CONTENT */
+:root {
+  --merry-green: #1f4d3a;
+  --green-font: #2c6d52;
+  --merry-red: #b3202a;
+  --merry-white: #fff;
+  --white-shadow: #fffa;
+  --merry-yellow: #ffd700;
+}
+
 @font-face {
   font-family: "Poppins";
   src:
@@ -99,7 +108,7 @@ button, input, select, textarea {
 
 *:focus-visible {
     border-radius: 3px;
-    outline: 3px solid #b3202a;
+    outline: 3px solid var(--merry-red);
 }
 
 body {
@@ -107,7 +116,7 @@ body {
   grid-template-columns: auto 1fr;
   grid-template-rows: auto auto 1fr;
   min-height: 100vh;
-  background-color: #1f4d3a;
+  background-color: var(--merry-green);
   font-family: "Poppins", var(--system-font-default), var(--system-font-top);
 }
 
@@ -149,12 +158,12 @@ aside {
   background-image: url("images/aside-bg.svg");
   background-size: auto 34px;
   background-repeat: repeat;
-  background-color: #b3202a;
+  background-color: var(--merry-red);
 
   & h1, & ul {
     padding: 16px 24px;
-    background-color: #fff;
-    outline: 5px solid #ffd700;
+    background-color: var(--merry-white);
+    outline: 5px solid var(--merry-yellow);
     outline-offset: -7.5px;
   }
 
@@ -182,7 +191,7 @@ aside {
     justify-items: center;
 
     & a:hover, & a:focus {
-      color: #2c6d52;
+      color: var(--green-font);
     }
   }
 }
@@ -198,7 +207,7 @@ header {
   background-repeat: repeat;
 
   & *:focus-visible {
-    outline-color: #ffd700;
+    outline-color: var(--merry-yellow);
   }
 }
 
@@ -211,11 +220,11 @@ header {
   & button.icon {
     display: grid;
     border: none;
-    background-color: #fff;
+    background-color: var(--merry-white);
     mask: url("icons/search.svg");
 
     &:hover, &:focus {
-      background-color: #ffd700;
+      background-color: var(--merry-yellow);
     }
   }
 
@@ -227,9 +236,9 @@ header {
     background-color: #eee;
 
     &:focus {
-      background-color: #fff;
-      outline: 3px solid #ffd700;
-      box-shadow: 0 0 15px #fffa;
+      background-color: var(--merry-white);
+      outline: 3px solid var(--merry-yellow);
+      box-shadow: 0 0 15px var(--white-shadow);
     }
   }
 }
@@ -243,24 +252,24 @@ header {
   padding-right: 12px;
   font-size: 1.15rem;
   font-weight: bold;
-  color: #fff;
+  color: var(--merry-white);
 
   & a.icon {
-    background-color: #fff;
+    background-color: var(--merry-white);
     mask: url("icons/notifications.svg");
 
     &:hover, &:focus-visible {
-      background-color: #ffd700;
+      background-color: var(--merry-yellow);
     }
 
     &.active {
-      background-color: #ffd700;
+      background-color: var(--merry-yellow);
       mask: url("icons/notifications-on.svg");
     }
   }
 
   & .image {
-    border: 1px solid #fff;
+    border: 1px solid var(--merry-white);
     border-radius: 50%;
     background-image: url("images/christmas.jpg");
     background-position: -1px -1px;
@@ -269,13 +278,13 @@ header {
     background-color: #d6e6d9;
 
     &:hover, &:focus {
-      outline: 3px solid #ffd700;
-      box-shadow: 0 0 15px #fffa;
+      outline: 3px solid var(--merry-yellow);
+      box-shadow: 0 0 15px var(--white-shadow);
     }
   }
 
   & a:last-child:hover {
-    color: #ffd700;
+    color: var(--merry-yellow);
   }
 }
 
@@ -286,11 +295,11 @@ header {
     column-gap: 24px;
     font-family: "Playfair Display", Georgia, 'Times New Roman', Times, serif;
     font-style: italic;
-    color: #fff;
+    color: var(--merry-white);
 
   & .image {
       grid-row: span 2;
-      border: 1.5px solid #fff;
+      border: 1.5px solid var(--merry-white);
       border-radius: 50%;
       width: 90px;
       height: 90px;
@@ -328,8 +337,8 @@ header {
     font-weight: bold;
 
     &:hover, &:focus {
-      outline: 3px solid #ffd700;
-      box-shadow: 0 0 15px #fffa;
+      outline: 3px solid var(--merry-yellow);
+      box-shadow: 0 0 15px var(--white-shadow);
     }
   }
 }
@@ -339,7 +348,7 @@ header {
   padding: 10px 0;
   width: 98%;
   height: 10px;
-  background-color: #b3202a;
+  background-color: var(--merry-red);
   mask: 
     radial-gradient(7.33px at 50% calc(100% + 3px),#0000 calc(99% - 3px),#000 calc(101% - 3px) 99%,#0000 101%) calc(50% - 10px) calc(50% - 4px + .5px)/20px 8px repeat-x,
     radial-gradient(7.33px at 50% -3px,#0000 calc(99% - 3px),#000 calc(101% - 3px) 99%,#0000 101%) 50% calc(50% + 4px)/20px 8px repeat-x;
@@ -361,7 +370,7 @@ main {
   & h2 {
     font-family: "Playfair Display", Georgia, 'Times New Roman', Times, serif;
     font-size: 1.75rem;
-    color: #fff;
+    color: var(--merry-white);
   }
 
   & p {
@@ -383,13 +392,13 @@ main {
 .card {
   display: grid;
   gap: 8px;
-  border-left: 10px solid #b3202a;
+  border-left: 10px solid var(--merry-red);
   border-radius: 10px;
   padding: 24px;
-  background-color: #fff;
+  background-color: var(--merry-white);
 
   &:hover {
-    box-shadow: 0 0 15px #fffa;
+    box-shadow: 0 0 15px var(--white-shadow);
   }
 }
 
@@ -398,7 +407,7 @@ main {
   line-height: 1.4;
 
   &:hover, &:focus {
-    color: #2c6d52;
+    color: var(--green-font);
   }
 }
 
@@ -423,13 +432,13 @@ main {
       mask: url("icons/favorite-outline.svg");
 
       &.active {
-        background-color: #ffd700;
+        background-color: var(--merry-yellow);
         mask: url("icons/favorite.svg");
       }
     }
 
     &:hover, &:focus-visible {
-      background-color: #2c6d52;
+      background-color: var(--green-font);
     }
   }
 }
@@ -439,10 +448,10 @@ main {
   align-content: space-around;
   border-radius: 10px;
   padding: 24px;
-  background-color: #fff;
+  background-color: var(--merry-white);
 
   &:hover {
-    box-shadow: 0 0 15px #fffa;
+    box-shadow: 0 0 15px var(--white-shadow);
   }
 }
 
@@ -452,7 +461,7 @@ main {
     padding: 0 4px;
 
     &:hover, &:focus {
-      color: #2c6d52;
+      color: var(--green-font);
     }
   }
 
@@ -464,7 +473,7 @@ main {
   & hr {
     margin: 8px 0;
     border: none;
-    border-top: 1px solid #b3202a;
+    border-top: 1px solid var(--merry-red);
   }
 }
 
@@ -481,7 +490,7 @@ main {
       background-repeat: no-repeat;
 
       &:hover, &:focus {
-        outline: 3px solid #2c6d52;
+        outline: 3px solid var(--green-font);
       }
     }
 
@@ -513,7 +522,7 @@ main {
     }
 
     & a:hover, & a:focus {
-      color: #2c6d52;
+      color: var(--green-font);
     }
   }
 }
